@@ -313,6 +313,9 @@ img, svg { max-width: 100%; }
 .page .activities { list-style: none; padding-left: 0; }
 .page .activities li { padding: 8px 12px; border-left: 4px solid var(--blue); margin-bottom: 10px; background: var(--bg-soft); }
 .page .btn-row .btn { margin: 0 6px 8px; }
+.page .rental-photos { display: grid; grid-template-columns: 1fr; gap: 12px; margin-top: 10px; }
+.page .rental-photos img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); }
+@media (min-width: 768px) { .page .rental-photos { grid-template-columns: 1fr 1fr; } }
 
 /* ---------- Flyer pages (その他の活動の各ページ) ---------- */
 .page .flyer-images { display: grid; gap: 16px; grid-template-columns: 1fr; margin: 16px; }
