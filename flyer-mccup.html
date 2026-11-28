@@ -1,72 +1,118 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="robots" content="noindex, nofollow">
-  <title>CoderDojo さが（関係者向け）</title>
-  <link rel="icon" href="assets/logo-mark-t.png">
-  <style id="gate-style">
-    body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #e0f2f6;
-      font-family: "Zen Kaku Gothic New", -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", Meiryo, sans-serif; }
-    .gate { background: #fff; border-radius: 20px; padding: 32px 24px; width: min(360px, 92vw); text-align: center; box-shadow: 0 4px 16px rgba(0,0,0,.12); }
-    .gate img { width: 88px; height: auto; }
-    .gate h1 { font-size: 20px; margin: 8px 0 4px; }
-    .gate p { font-size: 13px; margin: 0 0 16px; color: #555; }
-    .gate input { width: 100%; padding: 10px 12px; font-size: 16px; border: 2px solid #86d1a0; border-radius: 8px; box-sizing: border-box; }
-    .gate button { margin-top: 12px; width: 100%; padding: 10px; font-size: 16px; border: 0; border-radius: 8px; background: #1493d2; color: #fff; cursor: pointer; }
-    .gate button:disabled { opacity: .6; cursor: wait; }
-    .err { color: #c0392b; font-size: 13px; min-height: 1.4em; margin: 8px 0 0; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Road to マイクラカップ in SAGA | CoderDojo さが</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=26">
 </head>
 <body>
-<form class="gate" id="gate">
-  <img src="assets/logo-mark-t.png" alt="">
-  <h1>CoderDojo さが</h1>
-  <p>このページは関係者向けです。パスワードを入力してください。</p>
-  <input type="password" id="pw" autocomplete="current-password" aria-label="パスワード" autofocus>
-  <button type="submit" id="go">開く</button>
-  <p class="err" id="err" role="alert"></p>
-</form>
+<header class="site-header">
+  <a class="logo" href="index.html">
+    <img src="assets/logo-mark-t.png" alt="" width="38" height="41">
+    <span>CoderDojo <b>さが</b></span>
+  </a>
+  <button class="menu-btn" aria-label="メニュー" aria-expanded="false" aria-controls="nav">
+    <span></span><span></span><span></span>
+  </button>
+  <nav id="nav" class="nav">
+    <a href="about.html">CoderDojoについて</a>
+    <a href="index.html#schedule">開催予定</a>
+    <a href="index.html#report">開催レポート</a>
+    <a href="reports.html">活動報告</a>
+    <a href="reports.html#media">メディア掲載</a>
+    <a href="index.html#news">お知らせ</a>
+    <a href="support.html">協力・支援</a>
+    <a href="mailto:saga.jp@coderdojo.com">お問い合わせ</a>
+    <a class="nav-cta nav-cta-primary" href="https://coderdojo-saga.peatix.com/" target="_blank" rel="noopener">参加申込</a>
+    <a class="nav-cta" href="support.html">寄付・協賛</a>
+  </nav>
+</header>
+
+<main class="page">
+  <div class="container">
+
+    <nav class="breadcrumb" aria-label="パンくずリスト">
+      <a href="index.html">ホーム</a> <span>&gt;</span> <a href="reports.html#other-events">活動報告</a> <span>&gt;</span> <span>Road to マイクラカップ in SAGA</span>
+    </nav>
+
+    <h1 class="page-title">Road to マイクラカップ in SAGA</h1>
+
+    <p>
+      マイクラカップ出場を目指す、佐賀県内の小・中学生向け全4回の講座です。2026年7月5日・19日、8月9日は
+      SAGA CHIKAで、8月30日は佐賀市青少年センターで開催しました。CoderDojo さが主催、先着15名。
+    </p>
+
+    <div class="carousel" data-carousel>
+      <div class="carousel-row">
+        <button type="button" class="carousel-prev" aria-label="前のページ">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M15 5l-7 7 7 7"/></svg>
+        </button>
+        <div class="carousel-track">
+          <img class="active" src="assets/flyers/mccup-front.jpg" alt="Road to マイクラカップ in SAGA チラシ（表）">
+          <img src="assets/flyers/mccup-back.jpg" alt="Road to マイクラカップ in SAGA チラシ（裏）">
+        </div>
+        <button type="button" class="carousel-next" aria-label="次のページ">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+      <ul class="carousel-dots">
+        <li><button type="button" class="active" aria-label="1ページ目"></button></li>
+        <li><button type="button" aria-label="2ページ目"></button></li>
+      </ul>
+    </div>
+
+    <p class="btn-row"><a class="btn btn-join" href="https://mccup.jp" target="_blank" rel="noopener">マイクラカップ公式サイトを見る</a></p>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <p>佐賀市内で毎月1回開催する子どもたちのためのプログラミングクラブ</p>
+  <ul class="footer-links">
+    <li><a href="about.html">CoderDojoについて</a></li>
+    <li><a href="index.html#schedule">開催予定</a></li>
+    <li><a href="index.html#report">開催レポート</a></li>
+    <li><a href="reports.html">活動報告</a></li>
+    <li><a href="reports.html#media">メディア掲載</a></li>
+    <li><a href="support.html">協力・支援</a></li>
+    <li><a href="https://www.facebook.com/CoderDojoSAGA/" target="_blank" rel="noopener">Facebook</a></li>
+    <li><a href="https://coderdojo-saga.peatix.com/" target="_blank" rel="noopener">Peatix</a></li>
+    <li><a href="mailto:saga.jp@coderdojo.com">お問い合わせ</a></li>
+  </ul>
+  <p class="copy">&copy; CoderDojo Saga.</p>
+</footer>
+
 <script>
-(() => {
-  const ENC = {"salt":"VJlmj5q1bDabKTdv/V/omw==","iv":"eiYg9zJyCtxQ1oGb","ct":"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","iter":600000};
-  const dec = s => Uint8Array.from(atob(s), ch => ch.charCodeAt(0));
-  async function unlock(pw) {
-    const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(pw), 'PBKDF2', false, ['deriveKey']);
-    const key = await crypto.subtle.deriveKey(
-      { name: 'PBKDF2', salt: dec(ENC.salt), iterations: ENC.iter, hash: 'SHA-256' },
-      base, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
-    const plain = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: dec(ENC.iv) }, key, dec(ENC.ct));
-    return JSON.parse(new TextDecoder().decode(plain));
-  }
-  function show(d) {
-    const gs = document.getElementById('gate-style'); if (gs) gs.remove();
-    document.head.insertAdjacentHTML('beforeend', d.headLinks.join(''));
-    document.title = d.title;
-    document.body.removeAttribute('style');
-    document.body.innerHTML = d.body;
-    new Function(d.js)();
-    if (location.hash) { const t = document.querySelector(location.hash); if (t) t.scrollIntoView(); }
-  }
-  const form = document.getElementById('gate'), err = document.getElementById('err');
-  async function attempt(pw, remember) {
-    try {
-      const d = await unlock(pw);
-      if (remember) { try { sessionStorage.setItem('cdsaga', pw); } catch (e) {} }
-      show(d);
-      return true;
-    } catch (e) { return false; }
-  }
-  form.addEventListener('submit', async e => {
-    e.preventDefault();
-    const btn = document.getElementById('go'); btn.disabled = true; err.textContent = '';
-    const ok = await attempt(document.getElementById('pw').value, true);
-    if (!ok) { err.textContent = 'パスワードが違います。'; btn.disabled = false; }
+  const btn = document.querySelector('.menu-btn');
+  const nav = document.getElementById('nav');
+  btn.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open);
   });
-  let saved = null; try { saved = sessionStorage.getItem('cdsaga'); } catch (e) {}
-  if (saved) attempt(saved, false);
-})();
+  nav.addEventListener('click', e => {
+    if (e.target.tagName === 'A') {
+      nav.classList.remove('open');
+      btn.setAttribute('aria-expanded', false);
+    }
+  });
+
+  document.querySelectorAll('[data-carousel]').forEach(car => {
+    const imgs = [...car.querySelectorAll('.carousel-track img')];
+    const dots = [...car.querySelectorAll('.carousel-dots button')];
+    let i = 0;
+    function show(n) {
+      i = (n + imgs.length) % imgs.length;
+      imgs.forEach((img, idx) => img.classList.toggle('active', idx === i));
+      dots.forEach((d, idx) => d.classList.toggle('active', idx === i));
+    }
+    car.querySelector('.carousel-prev').addEventListener('click', () => show(i - 1));
+    car.querySelector('.carousel-next').addEventListener('click', () => show(i + 1));
+    dots.forEach((d, idx) => d.addEventListener('click', () => show(idx)));
+  });
 </script>
 </body>
 </html>

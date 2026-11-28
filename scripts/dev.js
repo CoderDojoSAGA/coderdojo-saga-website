@@ -1,4 +1,4 @@
-// ローカル確認用サーバー。src/ の平文HTMLを優先して配信し、無ければルートのファイル（style.css, assets/）を配信する。
+// ローカル確認用サーバー。リポジトリのルートをそのまま配信する。
 // 使い方: node scripts/dev.js  →  http://localhost:8000/
 const http = require('http');
 const fs = require('fs');
@@ -10,7 +10,7 @@ const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 
 http.createServer((req, res) => {
   let p = decodeURIComponent(req.url.split('?')[0]);
   if (p.endsWith('/')) p += 'index.html';
-  const candidates = [path.join(root, 'src', p), path.join(root, p)].filter(f => f.startsWith(root));
+  const candidates = [path.join(root, p)].filter(f => f.startsWith(root));
   const file = candidates.find(f => fs.existsSync(f) && fs.statSync(f).isFile());
   if (!file) { res.writeHead(404); return res.end('Not found'); }
   res.writeHead(200, { 'Content-Type': types[path.extname(file)] || 'application/octet-stream' });

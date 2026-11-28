@@ -1,72 +1,89 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="robots" content="noindex, nofollow">
-  <title>CoderDojo さが（関係者向け）</title>
-  <link rel="icon" href="assets/logo-mark-t.png">
-  <style id="gate-style">
-    body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #e0f2f6;
-      font-family: "Zen Kaku Gothic New", -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", Meiryo, sans-serif; }
-    .gate { background: #fff; border-radius: 20px; padding: 32px 24px; width: min(360px, 92vw); text-align: center; box-shadow: 0 4px 16px rgba(0,0,0,.12); }
-    .gate img { width: 88px; height: auto; }
-    .gate h1 { font-size: 20px; margin: 8px 0 4px; }
-    .gate p { font-size: 13px; margin: 0 0 16px; color: #555; }
-    .gate input { width: 100%; padding: 10px 12px; font-size: 16px; border: 2px solid #86d1a0; border-radius: 8px; box-sizing: border-box; }
-    .gate button { margin-top: 12px; width: 100%; padding: 10px; font-size: 16px; border: 0; border-radius: 8px; background: #1493d2; color: #fff; cursor: pointer; }
-    .gate button:disabled { opacity: .6; cursor: wait; }
-    .err { color: #c0392b; font-size: 13px; min-height: 1.4em; margin: 8px 0 0; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>未来をつくる手のひらサイズの冒険 | CoderDojo さが</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=26">
 </head>
 <body>
-<form class="gate" id="gate">
-  <img src="assets/logo-mark-t.png" alt="">
-  <h1>CoderDojo さが</h1>
-  <p>このページは関係者向けです。パスワードを入力してください。</p>
-  <input type="password" id="pw" autocomplete="current-password" aria-label="パスワード" autofocus>
-  <button type="submit" id="go">開く</button>
-  <p class="err" id="err" role="alert"></p>
-</form>
+<header class="site-header">
+  <a class="logo" href="index.html">
+    <img src="assets/logo-mark-t.png" alt="" width="38" height="41">
+    <span>CoderDojo <b>さが</b></span>
+  </a>
+  <button class="menu-btn" aria-label="メニュー" aria-expanded="false" aria-controls="nav">
+    <span></span><span></span><span></span>
+  </button>
+  <nav id="nav" class="nav">
+    <a href="about.html">CoderDojoについて</a>
+    <a href="index.html#schedule">開催予定</a>
+    <a href="index.html#report">開催レポート</a>
+    <a href="reports.html">活動報告</a>
+    <a href="reports.html#media">メディア掲載</a>
+    <a href="index.html#news">お知らせ</a>
+    <a href="support.html">協力・支援</a>
+    <a href="mailto:saga.jp@coderdojo.com">お問い合わせ</a>
+    <a class="nav-cta nav-cta-primary" href="https://coderdojo-saga.peatix.com/" target="_blank" rel="noopener">参加申込</a>
+    <a class="nav-cta" href="support.html">寄付・協賛</a>
+  </nav>
+</header>
+
+<main class="page">
+  <div class="container">
+
+    <nav class="breadcrumb" aria-label="パンくずリスト">
+      <a href="index.html">ホーム</a> <span>&gt;</span> <a href="reports.html#other-events">活動報告</a> <span>&gt;</span> <span>未来をつくる手のひらサイズの冒険</span>
+    </nav>
+
+    <h1 class="page-title">未来をつくる手のひらサイズの冒険</h1>
+
+    <p>
+      小・中学生のための電子工作＆プログラミングワークショップです。2026年5月16日(土)は伊万里市会場（COZホール）、
+      17日(日)は佐賀市会場（アバンセ第3研修室）で開催しました。IX-Party・CoderDojo さがの共催です。
+    </p>
+
+    <div class="flyer-images">
+      <img src="assets/flyers/handheld.jpg" alt="未来をつくる手のひらサイズの冒険 チラシ">
+    </div>
+
+    <p class="btn-row"><a class="btn btn-join" href="https://coderdojosaga.github.io/denshikousakuWS/" target="_blank" rel="noopener">イベント詳細を見る</a></p>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <p>佐賀市内で毎月1回開催する子どもたちのためのプログラミングクラブ</p>
+  <ul class="footer-links">
+    <li><a href="about.html">CoderDojoについて</a></li>
+    <li><a href="index.html#schedule">開催予定</a></li>
+    <li><a href="index.html#report">開催レポート</a></li>
+    <li><a href="reports.html">活動報告</a></li>
+    <li><a href="reports.html#media">メディア掲載</a></li>
+    <li><a href="support.html">協力・支援</a></li>
+    <li><a href="https://www.facebook.com/CoderDojoSAGA/" target="_blank" rel="noopener">Facebook</a></li>
+    <li><a href="https://coderdojo-saga.peatix.com/" target="_blank" rel="noopener">Peatix</a></li>
+    <li><a href="mailto:saga.jp@coderdojo.com">お問い合わせ</a></li>
+  </ul>
+  <p class="copy">&copy; CoderDojo Saga.</p>
+</footer>
+
 <script>
-(() => {
-  const ENC = {"salt":"sNMNoNn/9xH9rBRwJaJiMw==","iv":"bkk9Bmw8/eaef78z","ct":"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","iter":600000};
-  const dec = s => Uint8Array.from(atob(s), ch => ch.charCodeAt(0));
-  async function unlock(pw) {
-    const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(pw), 'PBKDF2', false, ['deriveKey']);
-    const key = await crypto.subtle.deriveKey(
-      { name: 'PBKDF2', salt: dec(ENC.salt), iterations: ENC.iter, hash: 'SHA-256' },
-      base, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
-    const plain = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: dec(ENC.iv) }, key, dec(ENC.ct));
-    return JSON.parse(new TextDecoder().decode(plain));
-  }
-  function show(d) {
-    const gs = document.getElementById('gate-style'); if (gs) gs.remove();
-    document.head.insertAdjacentHTML('beforeend', d.headLinks.join(''));
-    document.title = d.title;
-    document.body.removeAttribute('style');
-    document.body.innerHTML = d.body;
-    new Function(d.js)();
-    if (location.hash) { const t = document.querySelector(location.hash); if (t) t.scrollIntoView(); }
-  }
-  const form = document.getElementById('gate'), err = document.getElementById('err');
-  async function attempt(pw, remember) {
-    try {
-      const d = await unlock(pw);
-      if (remember) { try { sessionStorage.setItem('cdsaga', pw); } catch (e) {} }
-      show(d);
-      return true;
-    } catch (e) { return false; }
-  }
-  form.addEventListener('submit', async e => {
-    e.preventDefault();
-    const btn = document.getElementById('go'); btn.disabled = true; err.textContent = '';
-    const ok = await attempt(document.getElementById('pw').value, true);
-    if (!ok) { err.textContent = 'パスワードが違います。'; btn.disabled = false; }
+  const btn = document.querySelector('.menu-btn');
+  const nav = document.getElementById('nav');
+  btn.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open);
   });
-  let saved = null; try { saved = sessionStorage.getItem('cdsaga'); } catch (e) {}
-  if (saved) attempt(saved, false);
-})();
+  nav.addEventListener('click', e => {
+    if (e.target.tagName === 'A') {
+      nav.classList.remove('open');
+      btn.setAttribute('aria-expanded', false);
+    }
+  });
 </script>
 </body>
 </html>
